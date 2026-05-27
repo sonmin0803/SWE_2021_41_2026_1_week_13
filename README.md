@@ -8,13 +8,12 @@ Week 13 assignment: Markdown & LaTeX CV.
 
 ## Submission Checklist
 
-1. Replace every `TODO` in `cv.tex` with accurate personal CV information.
-2. Create a GitHub repository named `SWE_2021_41_2026_1_week_13`.
-3. Upload `cv.tex` to that repository.
-4. Submit your GitHub ID to iCampus.
-5. Compile `cv.tex` on Overleaf or another LaTeX environment.
-6. Submit the compiled PDF to iCampus.
-7. Rename the PDF as `{student_id}_{name}.pdf`, for example `20225XXXX9_HongGildong.pdf`.
+1. Create a GitHub repository named `SWE_2021_41_2026_1_week_13`.
+2. Upload `cv.tex` to that repository.
+3. Submit your GitHub ID to iCampus.
+4. Compile `cv.tex` on Overleaf or another LaTeX environment.
+5. Submit the compiled PDF to iCampus.
+6. Name the PDF `2023315056_손승민.pdf`.
 
 ## Requirement Check
 
